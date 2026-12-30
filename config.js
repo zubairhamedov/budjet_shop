@@ -1,7 +1,7 @@
 // Supabase → Project Settings → API дан олинг. service_role / secret калитни БУ ЕРГА ЁЗМАНГ!
 const CONFIG = {
-  SUPABASE_URL: "https://SIZNING-PROEKT.supabase.co",
-  SUPABASE_KEY: "ANON_YOKI_PUBLISHABLE_KALIT",
+  SUPABASE_URL: "https://zgatqmnxhxlmrglgsrif.supabase.co",
+  SUPABASE_KEY: "sb_publishable_VkVUOWFXM5zr9Cq8s0ppYA_d9YewZ-Y",
   // Аккаунтлар тайёр бўлганда тўлдиринг
   PHONE: "",      // +996...
   WHATSAPP: "",   // 996...
