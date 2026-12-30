@@ -1,0 +1,40 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,sans-serif;color:#0c2d57;background:linear-gradient(180deg,#e0f2fe,#bae6fd 50%,#dbeafe) fixed;min-height:100vh;padding-bottom:90px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+h1,h2{font-family:Unbounded,sans-serif}
+header{text-align:center;padding:36px 16px 20px}
+h1{font-size:clamp(1.5rem,6vw,3.2rem);background:linear-gradient(90deg,#1d4ed8,#38bdf8,#1d4ed8);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+.logo{width:104px;margin:20px 0 12px;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 10px 18px #2563eb55)}
+.slogan{font-weight:600}
+nav,.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+nav a,nav span,.chips button,select,input,textarea{font:inherit;color:inherit;background:#ffffffcc;border:1px solid #7dd3fc;border-radius:30px;padding:10px 16px;text-decoration:none}
+button{font:inherit;cursor:pointer;transition:transform .2s}
+button:hover{transform:translateY(-2px)}
+.chips .on,.main,#cartBtn{background:linear-gradient(135deg,#38bdf8,#2563eb);color:#fff;border:0}
+main{max-width:1100px;margin:auto;padding:0 14px}
+select{display:block;margin:16px auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:#ffffffd9;border-radius:20px;padding:10px;display:flex;flex-direction:column;gap:6px;animation:rise .5s both;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #2563eb40}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.card p{font-size:.85rem;white-space:pre-line}
+.price{font-weight:800;font-size:1.15rem;color:#1d4ed8;margin-top:auto}
+.main{border-radius:30px;padding:11px}
+.main:disabled{opacity:.5}
+#cartBtn{position:fixed;right:16px;bottom:16px;border-radius:40px;padding:16px 22px;box-shadow:0 8px 24px #2563eb80}
+.bump{animation:bump .4s}
+dialog{margin:auto;width:min(440px,94vw);border:0;border-radius:24px;padding:22px;color:inherit;background:#f0f9ff}
+dialog::backdrop{background:#0c2d5780}
+dialog[open]{animation:rise .35s}
+.x{float:right;border:0;background:none;font-size:1.3rem}
+.row{display:flex;gap:8px;align-items:center;margin:10px 0}
+.row span{flex:1}
+.row button{border:1px solid #7dd3fc;background:#fff;border-radius:8px;width:32px;height:32px}
+form{display:grid;gap:10px;margin-top:12px}
+textarea{border-radius:16px}
+.fly{position:fixed;z-index:9;border-radius:50%;object-fit:cover;transition:all .7s cubic-bezier(.5,-.3,.7,1);pointer-events:none}
+@keyframes shine{to{background-position:200%}}
+@keyframes float{50%{transform:translateY(-10px) rotate(4deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes bump{50%{transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

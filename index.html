@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бюджетные товары</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="sky"></canvas>
+<header>
+  <h1>Бюджетные товары</h1>
+  <svg class="logo" viewBox="0 0 100 100" aria-label="Логотип">
+    <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+    <circle cx="50" cy="50" r="46" fill="url(#g)"/>
+    <path d="M30 40h40l-4 34H34zM40 40v-5a10 10 0 0 1 20 0v5" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M50 47l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff"/>
+  </svg>
+  <p class="slogan">Безупречный стиль по цене, которая вас приятно удивит</p>
+  <nav id="contacts"></nav>
+</header>
+<main>
+  <div id="cats" class="chips"></div>
+  <select id="sort" aria-label="Сортировка">
+    <option value="new">Сначала новинки</option>
+    <option value="cheap">Сначала дешевле</option>
+    <option value="rich">Сначала дороже</option>
+    <option value="many">Больше в наличии</option>
+    <option value="few">Меньше в наличии</option>
+  </select>
+  <div id="grid" class="grid"></div>
+</main>
+<button id="cartBtn">🛍 Корзина <b id="count">0</b></button>
+<dialog id="cart">
+  <button class="x" id="close" aria-label="Закрыть">✕</button>
+  <h2>Ваш выбор</h2>
+  <div id="items"></div>
+  <p id="total"></p>
+  <form id="order">
+    <input name="name" placeholder="Имя" required maxlength="40">
+    <input name="surname" placeholder="Фамилия" required maxlength="40">
+    <input name="phone" type="tel" placeholder="Номер телефона" required pattern="[0-9+ ()\-]{9,20}">
+    <button class="main">Оформить заказ</button>
+    <p id="msg" role="status"></p>
+  </form>
+</dialog>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
